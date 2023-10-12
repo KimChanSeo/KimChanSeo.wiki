@@ -1,4 +1,5 @@
 1) Get a shapefile for any area in Korea
+
  국가정보포털 오픈마켓에서 부산광역시 행정구역시군구_경계 shp파일을 다운받았다.
 <img width="1470" alt="스크린샷 2023-10-11 오후 5 45 58" src="https://github.com/KimChanSeo/KimChanSeo/assets/144189891/0740801c-a91c-4bf1-a9f4-c7f2cce10ead">
 
@@ -6,7 +7,9 @@
 <img width="1470" alt="스크린샷 2023-10-11 오후 5 50 14" src="https://github.com/KimChanSeo/KimChanSeo/assets/144189891/ae357fe6-3821-4c8a-b0b1-a29a8abd3769">
 
  속성테이블은 다음과 같다.
-<img width="533" alt="스크린샷 2023-10-11 오후 5 58 50" src="https://github.com/KimChanSeo/KimChanSeo/assets/144189891/24c48feb-2910-459f-9c9c-2b98516fd6bb">
+<img width="1470" alt="스크린샷 2023-10-12 오후 11 28 04" src="https://github.com/KimChanSeo/KimChanSeo/assets/144189891/d0399f0e-ab53-4536-a302-ed2ddf91898d">
+
+
 
 2) Get a spreadsheet (csv or xls) for the area
 
@@ -17,7 +20,13 @@
 <img width="1470" alt="스크린샷 2023-10-11 오전 11 02 54" src="https://github.com/KimChanSeo/KimChanSeo/assets/144189891/4a4de069-8f04-4055-be0e-17e5b3067037">
 <img width="1470" alt="스크린샷 2023-10-11 오전 11 03 08" src="https://github.com/KimChanSeo/KimChanSeo/assets/144189891/a2a1076f-9ce4-46e9-a5c1-cf51f7f08a7f">
 
+ 속성테이블은 다음과 같다.
+<img width="1470" alt="스크린샷 2023-10-12 오후 11 27 09" src="https://github.com/KimChanSeo/KimChanSeo/assets/144189891/5c5b43b1-7820-4b4d-81ac-6097e5ebdc1a">
 
+ shp파일과 결합한다.
+<img width="1470" alt="스크린샷 2023-10-12 오후 11 39 18" src="https://github.com/KimChanSeo/KimChanSeo/assets/144189891/ca7be968-2aec-4ad9-8492-4f342a983f60">
+
+<img width="1470" alt="스크린샷 2023-10-12 오후 11 40 03" src="https://github.com/KimChanSeo/KimChanSeo/assets/144189891/f401bbac-9af5-4b18-b41d-2486202ae907">
 
 
 3) Perform georeferencing
